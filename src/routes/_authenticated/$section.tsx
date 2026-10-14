@@ -10,7 +10,7 @@ import {
   type Order, type OrderStatus, type Dish, type Customer, type StockItem, type Review, type Campaign, type Range,
 } from "@/lib/data";
 
-export const Route = createFileRoute("/$section")({
+export const Route = createFileRoute("/_authenticated/$section")({
   beforeLoad: ({ params }) => {
     if (!nav.some((n) => n.to === "/" + params.section)) throw notFound();
   },

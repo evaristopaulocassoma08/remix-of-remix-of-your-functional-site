@@ -6,7 +6,7 @@ import { Calendar, Download, Plus, Banknote, ShoppingBag, UserPlus, ShoppingCart
 import { Shell, Card } from "@/components/Shell";
 import { trend, categories, dishes as seed, kz, type Range, type Dish } from "@/lib/data";
 
-export const Route = createFileRoute("/")({
+export const Route = createFileRoute("/_authenticated/")({
   head: () => ({
     meta: [
       { title: "Dashboard — FoodAnalytics" },
